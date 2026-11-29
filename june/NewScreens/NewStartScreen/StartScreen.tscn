@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://be1chal0v3218" path="res://assets/icons/chinese-coin.png" id="16_r6uio"]
 [ext_resource type="FontFile" uid="uid://dyra1cbm1igyb" path="res://assets/fonts/Poppins/Poppins-SemiBold.ttf" id="17_m077r"]
 [ext_resource type="Texture2D" uid="uid://bkb4uf65ggqfe" path="res://assets/icons/star.png" id="18_m077r"]
+[ext_resource type="Texture2D" uid="uid://p6fuyaicpugw" path="res://Test Samples/after the storm   what comes next.jpg" id="22_420u5"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_we570"]
 shader = ExtResource("2_aqhs8")
@@ -523,6 +524,16 @@ shader_parameter/strength = 6.45
 shader_parameter/angle = 315.0
 shader_parameter/progress = 0.0
 shader_parameter/shine_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ag3ns"]
+bg_color = Color(1, 1, 1, 1)
+skew = Vector2(-0.275, 0)
+corner_detail = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_420u5"]
+bg_color = Color(0, 0, 0, 1)
+skew = Vector2(-0.275, 0)
+corner_detail = 1
 
 [sub_resource type="Gradient" id="Gradient_v50bl"]
 offsets = PackedFloat32Array(0, 0.560241, 1)
@@ -1158,7 +1169,7 @@ theme_override_constants/shadow_offset_x = -1
 theme_override_constants/shadow_offset_y = 1
 theme_override_fonts/normal_font = ExtResource("2_xxjun")
 theme_override_font_sizes/normal_font_size = 22
-text = "You define the rule of the music."
+text = "You make your own rules."
 fit_content = true
 autowrap_mode = 0
 horizontal_alignment = 1
@@ -1487,7 +1498,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_sd0h8")
 
 [node name="MarginContainer" type="MarginContainer" parent="BorderButtons/User/PanelContainer" unique_id=258435029]
 layout_mode = 2
-theme_override_constants/margin_left = 20
+theme_override_constants/margin_left = 22
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 10
@@ -1501,10 +1512,10 @@ size_flags_horizontal = 3
 
 [node name="NameContainer" type="MarginContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=364491396]
 layout_mode = 2
+size_flags_vertical = 3
 theme_override_constants/margin_right = 10
 
 [node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/NameContainer" unique_id=925291959]
-custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = -2
@@ -1520,18 +1531,34 @@ vertical_alignment = 1
 [node name="MarginContainer" type="MarginContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1204421499]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_constants/margin_right = 10
 
 [node name="HBoxContainer" type="HBoxContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer" unique_id=903826594]
 layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
 
 [node name="CoinsContainer" type="MarginContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1621917332]
 layout_mode = 2
-size_flags_horizontal = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer" unique_id=589388766]
 layout_mode = 2
 theme_override_constants/separation = 10
-alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer/HBoxContainer" unique_id=506776695]
+custom_maximum_size = Vector2(125, -1)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.9219369, 0.9415145, 0.9611358, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = -1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/normal_font = ExtResource("17_m077r")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "0"
+fit_content = true
+autowrap_mode = 0
+vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer/HBoxContainer" unique_id=259498591]
 custom_minimum_size = Vector2(32, 32)
@@ -1555,21 +1582,6 @@ texture = ExtResource("16_r6uio")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer/HBoxContainer" unique_id=506776695]
-custom_maximum_size = Vector2(125, -1)
-layout_mode = 2
-theme_override_colors/default_color = Color(0.9219369, 0.9415145, 0.9611358, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = -1
-theme_override_constants/shadow_offset_y = 1
-theme_override_fonts/normal_font = ExtResource("17_m077r")
-theme_override_font_sizes/normal_font_size = 26
-bbcode_enabled = true
-text = "0"
-fit_content = true
-autowrap_mode = 0
-vertical_alignment = 1
-
 [node name="VSeparator" type="VSeparator" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=289010138]
 layout_mode = 2
 theme_override_constants/separation = 8
@@ -1577,12 +1589,26 @@ theme_override_styles/separator = SubResource("StyleBoxLine_m077r")
 
 [node name="CoinsContainer2" type="MarginContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=949991015]
 layout_mode = 2
-size_flags_horizontal = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer2" unique_id=1298630858]
 layout_mode = 2
 theme_override_constants/separation = 10
-alignment = 1
+alignment = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer2/HBoxContainer" unique_id=1270226148]
+custom_maximum_size = Vector2(125, -1)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.92156863, 0.9411765, 0.9607843, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = -1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/normal_font = ExtResource("17_m077r")
+theme_override_font_sizes/normal_font_size = 26
+bbcode_enabled = true
+text = "1402"
+fit_content = true
+autowrap_mode = 0
+vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer2/HBoxContainer" unique_id=448021943]
 custom_minimum_size = Vector2(32, 32)
@@ -1605,21 +1631,6 @@ offset_transform_position = Vector2(-1.38, 2.33)
 texture = ExtResource("18_m077r")
 expand_mode = 1
 stretch_mode = 4
-
-[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer/CoinsContainer2/HBoxContainer" unique_id=1270226148]
-custom_maximum_size = Vector2(125, -1)
-layout_mode = 2
-theme_override_colors/default_color = Color(0.92156863, 0.9411765, 0.9607843, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_constants/shadow_offset_x = -1
-theme_override_constants/shadow_offset_y = 1
-theme_override_fonts/normal_font = ExtResource("17_m077r")
-theme_override_font_sizes/normal_font_size = 26
-bbcode_enabled = true
-text = "1402"
-fit_content = true
-autowrap_mode = 0
-vertical_alignment = 1
 
 [node name="IconContainer" type="MarginContainer" parent="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer" unique_id=1545686856]
 layout_mode = 2
@@ -1872,6 +1883,132 @@ offset_transform_scale = Vector2(1.25, 1)
 offset_transform_visual_only = false
 mouse_default_cursor_shape = 2
 flat = true
+
+[node name="SongDisplay" type="MarginContainer" parent="BorderButtons" unique_id=735797442]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="Icon" type="PanelContainer" parent="BorderButtons/SongDisplay" unique_id=464075908]
+self_modulate = Color(0, 0, 0, 0.6784314)
+custom_minimum_size = Vector2(500, 125)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ag3ns")
+
+[node name="MarginContainer" type="MarginContainer" parent="BorderButtons/SongDisplay/Icon" unique_id=1625373842]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BorderButtons/SongDisplay/Icon/MarginContainer" unique_id=591375634]
+layout_mode = 2
+
+[node name="SongContainer" type="MarginContainer" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer" unique_id=646729884]
+layout_mode = 2
+offset_transform_enabled = true
+
+[node name="PanelContainer2" type="PanelContainer" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer" unique_id=1223810914]
+modulate = Color(0, 0, 0, 1)
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_position = Vector2(-4.79, 4.365)
+theme_override_styles/panel = SubResource("StyleBoxFlat_420u5")
+
+[node name="PanelContainer" type="PanelContainer" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer" unique_id=1615448746]
+clip_children = 2
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_420u5")
+
+[node name="ProgressBar" type="TextureProgressBar" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer/PanelContainer" unique_id=263094461]
+visible = false
+custom_minimum_size = Vector2(106, 106)
+layout_mode = 2
+size_flags_vertical = 4
+nine_patch_stretch = true
+
+[node name="TextureRect" type="TextureRect" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer/PanelContainer" unique_id=636766779]
+texture_repeat = 3
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.31, 1.31)
+texture = ExtResource("22_420u5")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Shine" type="ColorRect" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer/PanelContainer" unique_id=427089910]
+material = SubResource("ShaderMaterial_5c5xv")
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.285, 1)
+color = Color(18.892157, 18.892157, 18.892157, 1)
+
+[node name="Flash" type="ColorRect" parent="BorderButtons/SongDisplay/Icon/MarginContainer/HBoxContainer/SongContainer/PanelContainer" unique_id=1441639794]
+layout_mode = 2
+color = Color(1, 1, 1, 0)
+
+[node name="PanelContainer" type="PanelContainer" parent="BorderButtons/SongDisplay" unique_id=1462786651]
+clip_children = 1
+z_index = -1
+custom_minimum_size = Vector2(500, 125)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ag3ns")
+
+[node name="MarginContainer" type="MarginContainer" parent="BorderButtons/SongDisplay/PanelContainer" unique_id=1902989390]
+z_index = 1
+layout_mode = 2
+theme_override_constants/margin_left = 125
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer" unique_id=1116971432]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/HBoxContainer" unique_id=265768556]
+layout_mode = 2
+theme_override_constants/separation = -8
+
+[node name="MarginContainer" type="MarginContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=63401901]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_transform_enabled = true
+theme_override_constants/margin_top = 12
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer" unique_id=307094279]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = -2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/normal_font = ExtResource("15_qrgr3")
+theme_override_font_sizes/normal_font_size = 28
+text = "You're on"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+autowrap_trim_flags = 0
+vertical_alignment = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1535157817]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/MarginContainer2" unique_id=1794464291]
+self_modulate = Color(1, 1, 1, 0.84313726)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.94, 0.94, 0.94, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = -2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/normal_font = ExtResource("15_qrgr3")
+theme_override_font_sizes/normal_font_size = 24
+text = "Madeon"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+autowrap_trim_flags = 0
+vertical_alignment = 1
 
 [node name="Title" type="MarginContainer" parent="." unique_id=1392246055]
 visible = false
