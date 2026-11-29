@@ -358,7 +358,8 @@ func _load_video_settings() -> void:
 			get_viewport().msaa_2d = Viewport.MSAA_8X
 
 func _load_audio_settings() -> void:
-	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Song"), linear_to_db(_settings_dictionary["audio_main_volume"]))
+	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Gameplay"), linear_to_db(_settings_dictionary["audio_main_volume"]))
+	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Menu"), linear_to_db(_settings_dictionary["audio_main_volume"]))
 	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Sound Effect"), linear_to_db(_settings_dictionary["audio_sfx"]))
 
 func _load_controls_settings() -> void:

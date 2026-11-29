@@ -13,9 +13,12 @@ var offset : float = 0.0
 const TIME_SAMPLE : float = 25.0
 const SAMPLE_FADE_DURATION : float = 2.0
 
+enum BusTypes{MENU, GAMEPLAY}
+
 func _ready() -> void:
 	finished.connect(_finished)
-	bus = &"Song"
+	
+	set_bus_type(BusTypes.MENU)
 
 func _process(_delta: float) -> void:
 	
@@ -44,3 +47,10 @@ func is_finished() -> bool:
 
 func get_duration() -> float:
 	return _duration
+
+func set_bus_type(bus_type : BusTypes) -> void:
+	match bus_type:
+		BusTypes.MENU:
+			bus = &"Menu"
+		BusTypes.GAMEPLAY:
+			bus = &"Gameplay"
