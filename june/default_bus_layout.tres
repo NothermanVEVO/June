@@ -4,7 +4,6 @@
 resource_name = "SpectrumAnalyzer"
 
 [resource]
-bus/0/send = &"New Bus 2"
 bus/1/name = &"Gameplay"
 bus/1/solo = false
 bus/1/mute = false
