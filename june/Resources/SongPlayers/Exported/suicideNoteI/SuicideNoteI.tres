@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://cd3jub0gmdbfb"]
+
+[ext_resource type="Texture2D" uid="uid://ba01di4cn7tfq" path="res://Resources/SongPlayers/Exported/suicideNoteI/dystopia - dysmn.jpg" id="1_fjld4"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_my05q"]
+[ext_resource type="AudioStream" uid="uid://cxh30napbes4f" path="res://Resources/SongPlayers/Exported/suicideNoteI/Dysmn - Suicide Note I.mp3" id="3_nvmr5"]
+
+[resource]
+script = ExtResource("1_my05q")
+image_texture = ExtResource("1_fjld4")
+song_stream = ExtResource("3_nvmr5")
+song_name = "Suicide Note I"
+artist_name = "Dysmn"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

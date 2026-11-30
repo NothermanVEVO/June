@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctoghcihet7ey"
+path="res://.godot/imported/k resort - wolf n bear.mp3-be142c91942b4c1951a9deb59212b930.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/kResort/k resort - wolf n bear.mp3"
+dest_files=["res://.godot/imported/k resort - wolf n bear.mp3-be142c91942b4c1951a9deb59212b930.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

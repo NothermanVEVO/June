@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MenuSongs" format=3 uid="uid://cm6si4ds82wfk"]
+
+[ext_resource type="Script" uid="uid://ik06tnggjsjy" path="res://Resources/SongPlayers/Exported/MenuSongs.gd" id="1_nq4cy"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="2_28jis"]
+[ext_resource type="Resource" uid="uid://b68d4rwn2ebl5" path="res://Resources/SongPlayers/Exported/lush/Lush.tres" id="3_i81uy"]
+[ext_resource type="Resource" uid="uid://cqcwhe4ouqkj5" path="res://Resources/SongPlayers/Exported/witch/Witch.tres" id="4_ucegk"]
+[ext_resource type="Resource" uid="uid://dwbnhfx5khmo6" path="res://Resources/SongPlayers/Exported/clique/Clique.tres" id="5_vksu0"]
+[ext_resource type="Resource" uid="uid://d345uy5a4ansx" path="res://Resources/SongPlayers/Exported/besitos/Besitos.tres" id="6_wyub2"]
+[ext_resource type="Resource" uid="uid://ci7p2qik3tlpe" path="res://Resources/SongPlayers/Exported/dracula/Dracula.tres" id="7_tbhk2"]
+[ext_resource type="Resource" uid="uid://we1pjgtjiem0" path="res://Resources/SongPlayers/Exported/kResort/KResort.tres" id="8_2tcii"]
+[ext_resource type="Resource" uid="uid://daabep0t0css0" path="res://Resources/SongPlayers/Exported/youreOn/YouReOn.tres" id="9_3mf3p"]
+[ext_resource type="Resource" uid="uid://7lvaiuh4y7hd" path="res://Resources/SongPlayers/Exported/landslide/Landslide.tres" id="10_um8fy"]
+[ext_resource type="Resource" uid="uid://b1vxiwhy1c4pw" path="res://Resources/SongPlayers/Exported/waitForMe/WaitForMe.tres" id="11_7lb2r"]
+[ext_resource type="Resource" uid="uid://co50g2inxi8mj" path="res://Resources/SongPlayers/Exported/kingslayer/Kingslayer.tres" id="12_mb362"]
+[ext_resource type="Resource" uid="uid://ctncwnif7t4pu" path="res://Resources/SongPlayers/Exported/seeYouAgain/SeeYouAgain.tres" id="13_p2ihs"]
+[ext_resource type="Resource" uid="uid://kvak2gsoehhd" path="res://Resources/SongPlayers/Exported/novemberRain/NovemberRain.tres" id="14_qeo3k"]
+[ext_resource type="Resource" uid="uid://cd3jub0gmdbfb" path="res://Resources/SongPlayers/Exported/suicideNoteI/SuicideNoteI.tres" id="15_mk54t"]
+[ext_resource type="Resource" uid="uid://cbu65kunfr500" path="res://Resources/SongPlayers/Exported/holdOnTillMay/HoldOnTillMay.tres" id="16_p3qvd"]
+[ext_resource type="Resource" uid="uid://bvnhybvq4gdvk" path="res://Resources/SongPlayers/Exported/dreamDreamDream/DreamDreamDream.tres" id="17_tw02m"]
+[ext_resource type="Resource" uid="uid://b4kj3h6i2ad86" path="res://Resources/SongPlayers/Exported/everyLivingBreathingMoment/EveryLivingBreathingMoment.tres" id="18_k4vdo"]
+
+[resource]
+script = ExtResource("1_nq4cy")
+songs_displays = Array[ExtResource("2_28jis")]([ExtResource("3_i81uy"), ExtResource("4_ucegk"), ExtResource("5_vksu0"), ExtResource("6_wyub2"), ExtResource("7_tbhk2"), ExtResource("8_2tcii"), ExtResource("9_3mf3p"), ExtResource("10_um8fy"), ExtResource("11_7lb2r"), ExtResource("12_mb362"), ExtResource("13_p2ihs"), ExtResource("14_qeo3k"), ExtResource("15_mk54t"), ExtResource("16_p3qvd"), ExtResource("17_tw02m"), ExtResource("18_k4vdo")])
+metadata/_custom_type_script = "uid://ik06tnggjsjy"

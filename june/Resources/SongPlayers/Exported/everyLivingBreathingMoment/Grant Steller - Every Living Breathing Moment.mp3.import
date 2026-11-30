@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dsslihje7k0pl"
+path="res://.godot/imported/Grant Steller - Every Living Breathing Moment.mp3-06aea927ab80cc31838ab5346769f872.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/everyLivingBreathingMoment/Grant Steller - Every Living Breathing Moment.mp3"
+dest_files=["res://.godot/imported/Grant Steller - Every Living Breathing Moment.mp3-06aea927ab80cc31838ab5346769f872.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

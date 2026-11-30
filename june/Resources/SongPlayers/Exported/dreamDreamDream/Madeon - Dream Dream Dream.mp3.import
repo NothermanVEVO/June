@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bj4m0soj0mwgb"
+path="res://.godot/imported/Madeon - Dream Dream Dream.mp3-df0f8d703f75c38cbcc780b725bb4965.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/dreamDreamDream/Madeon - Dream Dream Dream.mp3"
+dest_files=["res://.godot/imported/Madeon - Dream Dream Dream.mp3-df0f8d703f75c38cbcc780b725bb4965.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

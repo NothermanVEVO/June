@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://b4kj3h6i2ad86"]
+
+[ext_resource type="Texture2D" uid="uid://7aygjk3q22e1" path="res://Resources/SongPlayers/Exported/everyLivingBreathingMoment/Every Living Breathing Moment.jpg" id="1_143vq"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_rj44b"]
+[ext_resource type="AudioStream" uid="uid://dsslihje7k0pl" path="res://Resources/SongPlayers/Exported/everyLivingBreathingMoment/Grant Steller - Every Living Breathing Moment.mp3" id="3_e4m2w"]
+
+[resource]
+script = ExtResource("1_rj44b")
+image_texture = ExtResource("1_143vq")
+song_stream = ExtResource("3_e4m2w")
+song_name = "Every Living Breathing Moment"
+artist_name = "Grant Steller"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

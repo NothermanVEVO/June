@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://cqcwhe4ouqkj5"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_5te6g"]
+[ext_resource type="Texture2D" uid="uid://cupnmhen7x06g" path="res://Resources/SongPlayers/Exported/witch/witch - total dead center.jpg" id="1_8svck"]
+[ext_resource type="AudioStream" uid="uid://biw64akfnbqq4" path="res://Resources/SongPlayers/Exported/witch/Witch - TotalDeadCenter.mp3" id="3_kmkxm"]
+
+[resource]
+script = ExtResource("1_5te6g")
+image_texture = ExtResource("1_8svck")
+song_stream = ExtResource("3_kmkxm")
+song_name = "Witch"
+artist_name = "TotalDeadCenter"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

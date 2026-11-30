@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://ctncwnif7t4pu"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_8q6c6"]
+[ext_resource type="Texture2D" uid="uid://c1kmdqpqsw81b" path="res://Resources/SongPlayers/Exported/seeYouAgain/see you again.jpg" id="1_r6xkf"]
+[ext_resource type="AudioStream" uid="uid://cb56s8ampvfo6" path="res://Resources/SongPlayers/Exported/seeYouAgain/see you again by tyler the creator but from heaven.mp3" id="3_fxsgm"]
+
+[resource]
+script = ExtResource("1_8q6c6")
+image_texture = ExtResource("1_r6xkf")
+song_stream = ExtResource("3_fxsgm")
+song_name = "See you again from Heaven"
+artist_name = "Tyler the Creator"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

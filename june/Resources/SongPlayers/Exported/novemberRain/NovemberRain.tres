@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://kvak2gsoehhd"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_iy2pi"]
+[ext_resource type="Texture2D" uid="uid://g243llkxqlbt" path="res://Resources/SongPlayers/Exported/novemberRain/november rain - gun n roses.jpg" id="1_vd8ol"]
+[ext_resource type="AudioStream" uid="uid://dhecfbv77fe36" path="res://Resources/SongPlayers/Exported/novemberRain/Guns N' Roses - November Rain.mp3" id="3_hhl7m"]
+
+[resource]
+script = ExtResource("1_iy2pi")
+image_texture = ExtResource("1_vd8ol")
+song_stream = ExtResource("3_hhl7m")
+song_name = "November Rain"
+artist_name = "Guns N' Roses"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

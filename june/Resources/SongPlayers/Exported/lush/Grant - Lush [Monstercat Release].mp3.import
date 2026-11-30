@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://usfb12ipf051"
+path="res://.godot/imported/Grant - Lush [Monstercat Release].mp3-6b93bf163a39962130b4838d21daa65f.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/lush/Grant - Lush [Monstercat Release].mp3"
+dest_files=["res://.godot/imported/Grant - Lush [Monstercat Release].mp3-6b93bf163a39962130b4838d21daa65f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

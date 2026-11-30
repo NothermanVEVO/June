@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://bvnhybvq4gdvk"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_cl7sq"]
+[ext_resource type="Texture2D" uid="uid://bpur5wt3qgdu4" path="res://Resources/SongPlayers/Exported/dreamDreamDream/Dream Dream Dream - madeon.jpg" id="1_q6ptk"]
+[ext_resource type="AudioStream" uid="uid://bj4m0soj0mwgb" path="res://Resources/SongPlayers/Exported/dreamDreamDream/Madeon - Dream Dream Dream.mp3" id="3_7yvvh"]
+
+[resource]
+script = ExtResource("1_cl7sq")
+image_texture = ExtResource("1_q6ptk")
+song_stream = ExtResource("3_7yvvh")
+song_name = "Dream Dream Dream"
+artist_name = "Madeon"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

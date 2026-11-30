@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://dwbnhfx5khmo6"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_bky27"]
+[ext_resource type="Texture2D" uid="uid://d1n3ckc4jy1x4" path="res://Resources/SongPlayers/Exported/clique/clique - hayve n typhon.jpg" id="1_o67x4"]
+[ext_resource type="AudioStream" uid="uid://bxs5lxx1mlfqm" path="res://Resources/SongPlayers/Exported/clique/hayve & Typhon - Clique [Monstercat Remake].mp3" id="3_o16k8"]
+
+[resource]
+script = ExtResource("1_bky27")
+image_texture = ExtResource("1_o67x4")
+song_stream = ExtResource("3_o16k8")
+song_name = "Clique"
+artist_name = "Hayve & Typhon"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

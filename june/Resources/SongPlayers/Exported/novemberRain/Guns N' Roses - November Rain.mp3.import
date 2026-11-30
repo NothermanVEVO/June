@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dhecfbv77fe36"
+path="res://.godot/imported/Guns N' Roses - November Rain.mp3-5ccf4df5d38089a5e3cff45b71c35f75.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/novemberRain/Guns N' Roses - November Rain.mp3"
+dest_files=["res://.godot/imported/Guns N' Roses - November Rain.mp3-5ccf4df5d38089a5e3cff45b71c35f75.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -43,9 +43,6 @@ func _ready() -> void:
 	var bus_index := AudioServer.get_bus_index("Menu")
 	spectrum = AudioServer.get_bus_effect_instance(bus_index, 0) as AudioEffectSpectrumAnalyzerInstance
 
-	Song.stream = load("uid://bufbjsw4gi662")
-	Song.play()
-
 func _process(delta: float) -> void:
 	_update_bars(delta)
 	_update_progress()

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://b68d4rwn2ebl5"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_q3evg"]
+[ext_resource type="Texture2D" uid="uid://milbu7kgwf6i" path="res://Resources/SongPlayers/Exported/lush/lush - grant.jpg" id="1_suwuj"]
+[ext_resource type="AudioStream" uid="uid://usfb12ipf051" path="res://Resources/SongPlayers/Exported/lush/Grant - Lush [Monstercat Release].mp3" id="3_gnio7"]
+
+[resource]
+script = ExtResource("1_q3evg")
+image_texture = ExtResource("1_suwuj")
+song_stream = ExtResource("3_gnio7")
+song_name = "Lush"
+artist_name = "Grant"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

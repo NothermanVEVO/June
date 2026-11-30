@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://sj3no6lph6fk"
+path="res://.godot/imported/Dracula - Tame Impala.mp3-6ac7ae1fb89c12a4222d706d96d890c8.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/dracula/Dracula - Tame Impala.mp3"
+dest_files=["res://.godot/imported/Dracula - Tame Impala.mp3-6ac7ae1fb89c12a4222d706d96d890c8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

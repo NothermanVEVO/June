@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://b1vxiwhy1c4pw"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_1xefm"]
+[ext_resource type="Texture2D" uid="uid://cvkwrbodgalef" path="res://Resources/SongPlayers/Exported/waitForMe/euphonic rush - bonesaw.jpg" id="1_6sarl"]
+[ext_resource type="AudioStream" uid="uid://bpghmsxwwd1lm" path="res://Resources/SongPlayers/Exported/waitForMe/Wait For Me - bonesaw.mp3" id="3_vhpqf"]
+
+[resource]
+script = ExtResource("1_1xefm")
+image_texture = ExtResource("1_6sarl")
+song_stream = ExtResource("3_vhpqf")
+song_name = "Wait for Me"
+artist_name = "Bonesaw"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

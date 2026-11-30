@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://7lvaiuh4y7hd"]
+
+[ext_resource type="Texture2D" uid="uid://cf64sl3hqb1kk" path="res://Resources/SongPlayers/Exported/landslide/tsubi club.jpg" id="1_6dgiw"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_c283o"]
+[ext_resource type="AudioStream" uid="uid://bi2cuteq4wq33" path="res://Resources/SongPlayers/Exported/landslide/tsubi club - landslide.mp3" id="3_2pxdi"]
+
+[resource]
+script = ExtResource("1_c283o")
+image_texture = ExtResource("1_6dgiw")
+song_stream = ExtResource("3_2pxdi")
+song_name = "landslide"
+artist_name = "tsubi club"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

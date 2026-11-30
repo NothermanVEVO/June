@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://cbu65kunfr500"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_rt6jy"]
+[ext_resource type="Texture2D" uid="uid://bn57t08qy5tol" path="res://Resources/SongPlayers/Exported/holdOnTillMay/Collide with the sky - pierce the veil.jpg" id="1_wpp5t"]
+[ext_resource type="AudioStream" uid="uid://1dnb7gqiui13" path="res://Resources/SongPlayers/Exported/holdOnTillMay/Hold On Till May - pierce the veil.mp3" id="3_0nf2s"]
+
+[resource]
+script = ExtResource("1_rt6jy")
+image_texture = ExtResource("1_wpp5t")
+song_stream = ExtResource("3_0nf2s")
+song_name = "Hold On Till May"
+artist_name = "Pierce the Veil"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

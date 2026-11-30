@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://d345uy5a4ansx"]
+
+[ext_resource type="Texture2D" uid="uid://oeptlpx2jedx" path="res://Resources/SongPlayers/Exported/besitos/selfish machines - pierce the veil.jpg" id="1_e8lve"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_ht1eh"]
+[ext_resource type="AudioStream" uid="uid://x5g8nup7744t" path="res://Resources/SongPlayers/Exported/besitos/Besitos - Pierce the veil.mp3" id="3_vkkvh"]
+
+[resource]
+script = ExtResource("1_ht1eh")
+image_texture = ExtResource("1_e8lve")
+song_stream = ExtResource("3_vkkvh")
+song_name = "Besitos"
+artist_name = "Pierce the Veil"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

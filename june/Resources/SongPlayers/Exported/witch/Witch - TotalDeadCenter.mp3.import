@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://biw64akfnbqq4"
+path="res://.godot/imported/Witch - TotalDeadCenter.mp3-09626a3d2cfa7ad935fd24d2565a3939.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/witch/Witch - TotalDeadCenter.mp3"
+dest_files=["res://.godot/imported/Witch - TotalDeadCenter.mp3-09626a3d2cfa7ad935fd24d2565a3939.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

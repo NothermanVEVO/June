@@ -1,5 +1,7 @@
 extends Resource
 
+class_name SongDisplay
+
 @export var image_texture : CompressedTexture2D
 @export var song_stream : AudioStream
 @export var song_name : String

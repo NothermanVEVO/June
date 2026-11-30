@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://x5g8nup7744t"
+path="res://.godot/imported/Besitos - Pierce the veil.mp3-b28aa4df3472b52528d55cee94e95c49.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/besitos/Besitos - Pierce the veil.mp3"
+dest_files=["res://.godot/imported/Besitos - Pierce the veil.mp3-b28aa4df3472b52528d55cee94e95c49.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

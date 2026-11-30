@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://ci7p2qik3tlpe"]
+
+[ext_resource type="Texture2D" uid="uid://c68sleduylyob" path="res://Resources/SongPlayers/Exported/dracula/dracula - tame impala.jpg" id="1_5xbbm"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_fm2jm"]
+[ext_resource type="AudioStream" uid="uid://sj3no6lph6fk" path="res://Resources/SongPlayers/Exported/dracula/Dracula - Tame Impala.mp3" id="3_y624l"]
+
+[resource]
+script = ExtResource("1_fm2jm")
+image_texture = ExtResource("1_5xbbm")
+song_stream = ExtResource("3_y624l")
+song_name = "Dracula"
+artist_name = "Tame Impala"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

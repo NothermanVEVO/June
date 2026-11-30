@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://we1pjgtjiem0"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_dvx8o"]
+[ext_resource type="Texture2D" uid="uid://0hw51bkvo0o6" path="res://Resources/SongPlayers/Exported/kResort/wolf & bear - bloodletter.png" id="1_po6mg"]
+[ext_resource type="AudioStream" uid="uid://ctoghcihet7ey" path="res://Resources/SongPlayers/Exported/kResort/k resort - wolf n bear.mp3" id="3_vdhi8"]
+
+[resource]
+script = ExtResource("1_dvx8o")
+image_texture = ExtResource("1_po6mg")
+song_stream = ExtResource("3_vdhi8")
+song_name = "K. Resort"
+artist_name = "Wolf & Bear"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

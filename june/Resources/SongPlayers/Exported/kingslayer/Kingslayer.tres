@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://co50g2inxi8mj"]
+
+[ext_resource type="Texture2D" uid="uid://ccbfc5lftwp2h" path="res://Resources/SongPlayers/Exported/kingslayer/kingslayer - bring me the horizon.jpg" id="1_tvm8a"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="2_d4vlr"]
+[ext_resource type="AudioStream" uid="uid://sjvfkqijpjf1" path="res://Resources/SongPlayers/Exported/kingslayer/Bring Me The Horizon - Kingslayer ft. BABYMETAL.mp3" id="3_ph3kr"]
+
+[resource]
+script = ExtResource("2_d4vlr")
+image_texture = ExtResource("1_tvm8a")
+song_stream = ExtResource("3_ph3kr")
+song_name = "Kingslayer (feat. BABYMETAL)"
+artist_name = "Bring me the Horizon"
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

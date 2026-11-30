@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpghmsxwwd1lm"
+path="res://.godot/imported/Wait For Me - bonesaw.mp3-30119eda1eb472286db994ae7ee374a2.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/waitForMe/Wait For Me - bonesaw.mp3"
+dest_files=["res://.godot/imported/Wait For Me - bonesaw.mp3-30119eda1eb472286db994ae7ee374a2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
