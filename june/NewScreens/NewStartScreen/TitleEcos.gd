@@ -19,7 +19,7 @@ func _ready() -> void:
 
 	label_width = label1.size.x
 
-	label1.position.x = -(label_width / 2) - spacing
+	label1.position.x = label_width / 2#-(label_width / 2) - spacing
 	label2.position.x = label1.position.x - label_width - spacing
 
 func _process(delta: float) -> void:

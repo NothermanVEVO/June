@@ -10,4 +10,6 @@ image_texture = ExtResource("1_6dgiw")
 song_stream = ExtResource("3_2pxdi")
 song_name = "landslide"
 artist_name = "tsubi club"
+has_drop = true
+beat_drop_time = 16.2
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

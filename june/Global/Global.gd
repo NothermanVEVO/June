@@ -29,8 +29,9 @@ const HIGHLIGHT_SHADER = preload("res://shaders/Highlight.gdshader")
 
 var _mouse_effect : MouseEffect
 
-#var START_SCREEN_SCENE := load("res://Screens/StartScreen.tscn")
-var START_SCREEN_SCENE := load("res://NewScreens/StartScreen/StartScreen.tscn")
+#var START_SCREEN_SCENE := load("res://Screens/StartScreen.tscn")=
+#var START_SCREEN_SCENE := load("res://NewScreens/StartScreen/StartScreen.tscn")
+var START_SCREEN_SCENE := load("res://NewScreens/NewStartScreen/StartScreen.tscn")
 var SELECTION_SCREEN_SCENE := load("res://Screens/SelectionScreen/SelectionScreen.tscn")
 var EDITOR_SCREEN_SCENE := load("res://Screens/EditorScreen.tscn")
 var SIDE_EDITOR_SCREEN_SCENE := load("res://Editor/SIDE/Settings/SideEditorSettings.tscn")

@@ -10,4 +10,6 @@ image_texture = ExtResource("1_po6mg")
 song_stream = ExtResource("3_vdhi8")
 song_name = "K. Resort"
 artist_name = "Wolf & Bear"
+has_drop = true
+beat_drop_time = 10.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

@@ -10,4 +10,5 @@ image_texture = ExtResource("1_vd8ol")
 song_stream = ExtResource("3_hhl7m")
 song_name = "November Rain"
 artist_name = "Guns N' Roses"
+beat_drop_time = 49.3
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

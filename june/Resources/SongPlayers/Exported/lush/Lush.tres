@@ -10,4 +10,6 @@ image_texture = ExtResource("1_suwuj")
 song_stream = ExtResource("3_gnio7")
 song_name = "Lush"
 artist_name = "Grant"
+has_drop = true
+beat_drop_time = 35.4
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

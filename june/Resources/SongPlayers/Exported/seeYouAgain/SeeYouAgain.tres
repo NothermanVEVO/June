@@ -10,4 +10,5 @@ image_texture = ExtResource("1_r6xkf")
 song_stream = ExtResource("3_fxsgm")
 song_name = "See you again from Heaven"
 artist_name = "Tyler the Creator"
+beat_drop_time = 9.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

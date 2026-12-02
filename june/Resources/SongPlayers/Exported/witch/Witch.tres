@@ -10,4 +10,5 @@ image_texture = ExtResource("1_8svck")
 song_stream = ExtResource("3_kmkxm")
 song_name = "Witch"
 artist_name = "TotalDeadCenter"
+beat_drop_time = 44.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

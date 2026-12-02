@@ -18,8 +18,10 @@
 [ext_resource type="Resource" uid="uid://cbu65kunfr500" path="res://Resources/SongPlayers/Exported/holdOnTillMay/HoldOnTillMay.tres" id="16_p3qvd"]
 [ext_resource type="Resource" uid="uid://bvnhybvq4gdvk" path="res://Resources/SongPlayers/Exported/dreamDreamDream/DreamDreamDream.tres" id="17_tw02m"]
 [ext_resource type="Resource" uid="uid://b4kj3h6i2ad86" path="res://Resources/SongPlayers/Exported/everyLivingBreathingMoment/EveryLivingBreathingMoment.tres" id="18_k4vdo"]
+[ext_resource type="Resource" uid="uid://dcv3wr6sxyvh3" path="res://Resources/SongPlayers/Exported/ifTheSunBurnsOutTonight/IfTheSunBurnsOutTonight.tres" id="19_vksu0"]
+[ext_resource type="Resource" uid="uid://bh3yk38r3ehin" path="res://Resources/SongPlayers/Exported/songRequest/SongRequest.tres" id="20_wyub2"]
 
 [resource]
 script = ExtResource("1_nq4cy")
-songs_displays = Array[ExtResource("2_28jis")]([ExtResource("3_i81uy"), ExtResource("4_ucegk"), ExtResource("5_vksu0"), ExtResource("6_wyub2"), ExtResource("7_tbhk2"), ExtResource("8_2tcii"), ExtResource("9_3mf3p"), ExtResource("10_um8fy"), ExtResource("11_7lb2r"), ExtResource("12_mb362"), ExtResource("13_p2ihs"), ExtResource("14_qeo3k"), ExtResource("15_mk54t"), ExtResource("16_p3qvd"), ExtResource("17_tw02m"), ExtResource("18_k4vdo")])
+songs_displays = Array[ExtResource("2_28jis")]([ExtResource("3_i81uy"), ExtResource("4_ucegk"), ExtResource("5_vksu0"), ExtResource("6_wyub2"), ExtResource("7_tbhk2"), ExtResource("8_2tcii"), ExtResource("9_3mf3p"), ExtResource("10_um8fy"), ExtResource("11_7lb2r"), ExtResource("12_mb362"), ExtResource("13_p2ihs"), ExtResource("14_qeo3k"), ExtResource("15_mk54t"), ExtResource("16_p3qvd"), ExtResource("17_tw02m"), ExtResource("18_k4vdo"), ExtResource("19_vksu0"), ExtResource("20_wyub2")])
 metadata/_custom_type_script = "uid://ik06tnggjsjy"

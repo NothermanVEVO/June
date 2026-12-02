@@ -10,4 +10,5 @@ image_texture = ExtResource("1_6sarl")
 song_stream = ExtResource("3_vhpqf")
 song_name = "Wait for Me"
 artist_name = "Bonesaw"
+beat_drop_time = 9.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

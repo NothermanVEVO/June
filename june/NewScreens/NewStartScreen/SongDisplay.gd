@@ -1,5 +1,7 @@
 extends MarginContainer
 
+@onready var change_screens: Control = $"../../ChangeScreens"
+
 @onready var next_button: MarginContainer = $PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer/NextButton
 
 @onready var cover: TextureRect = $Icon/MarginContainer/HBoxContainer/SongContainer/PanelContainer/Cover
@@ -23,9 +25,11 @@ const COVER_DEFAULT_SCALE := Vector2(1.31, 1.31)
 
 var button_tween: Tween
 var song_tween: Tween
+static var current_song: SongDisplay
 var songs: MenuSongs = load("uid://cm6si4ds82wfk")
 var current_index := 0
 
+@onready var start_screen: StartScreen = $"../.."
 
 func _ready() -> void:
 	Song.set_bus_type(Song.BusTypes.MENU)
@@ -38,7 +42,19 @@ func _ready() -> void:
 		push_warning("A lista de músicas do menu está vazia.")
 		return
 
-	play_song(randi() % songs.songs_displays.size(), true)
+	if change_screens.was_at_settings():
+		if current_song:
+			animate_song_change(current_song, false)
+		return
+
+	songs.songs_displays.shuffle()
+
+	var available_songs := songs.songs_displays.filter(
+		func(song: SongDisplay) -> bool:
+			return song.has_drop
+	)
+
+	play_song(songs.songs_displays.find(available_songs.pick_random()), true)
 
 
 func play_song(index: int, first := false) -> void:
@@ -46,17 +62,19 @@ func play_song(index: int, first := false) -> void:
 		return
 
 	current_index = wrapi(index, 0, songs.songs_displays.size())
-	var data: SongDisplay = songs.songs_displays[current_index]
+	current_song = songs.songs_displays[current_index]
+	
+	start_screen.set_intro_song(current_song)
 
-	if data == null or data.song_stream == null:
+	if not current_song or not current_song.song_stream:
 		push_warning("Música sem dados ou sem áudio no índice %d." % current_index)
 		return
 
 	# O áudio troca na hora, para o clique responder rápido
-	Song.stream = data.song_stream
+	Song.stream = current_song.song_stream
 	Song.play()
 
-	animate_song_change(data, first)
+	animate_song_change(current_song, first)
 
 
 func next_song() -> void:

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://dcv3wr6sxyvh3"]
+
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_ge7bg"]
+[ext_resource type="Texture2D" uid="uid://cq6diqxg15b5l" path="res://Resources/SongPlayers/Exported/ifTheSunBurnsOutTonight/If The Sun Burns Out Tonight - valorant.jpg" id="1_ydmon"]
+[ext_resource type="AudioStream" uid="uid://cns5sl4w3nwb0" path="res://Resources/SongPlayers/Exported/ifTheSunBurnsOutTonight/If The Sun Burns Out Tonight (feat. Oli Sykes & Courtney LaPlante).mp3" id="3_ex3pg"]
+
+[resource]
+script = ExtResource("1_ge7bg")
+image_texture = ExtResource("1_ydmon")
+song_stream = ExtResource("3_ex3pg")
+song_name = "If The Sun Burns Out Tonight"
+artist_name = "VALORANT"
+has_drop = true
+beat_drop_time = 125.0
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

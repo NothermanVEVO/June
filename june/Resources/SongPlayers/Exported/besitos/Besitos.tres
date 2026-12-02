@@ -10,4 +10,5 @@ image_texture = ExtResource("1_e8lve")
 song_stream = ExtResource("3_vkkvh")
 song_name = "Besitos"
 artist_name = "Pierce the Veil"
+beat_drop_time = 9.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

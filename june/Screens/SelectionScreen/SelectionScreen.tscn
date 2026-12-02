@@ -89,7 +89,6 @@ theme = ExtResource("2_y1arh")
 theme_override_font_sizes/font_size = 40
 tab_alignment = 1
 current_tab = 0
-tab_1/disabled = true
 tab_2/disabled = true
 
 [node name="4 Botões" parent="VBoxContainer/Songs/HBoxContainer/MarginContainer/SelectedSong" unique_id=1153354112 instance=ExtResource("2_y8xdi")]

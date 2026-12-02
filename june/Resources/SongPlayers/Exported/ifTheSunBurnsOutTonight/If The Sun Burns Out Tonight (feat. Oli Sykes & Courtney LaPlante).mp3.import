@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cns5sl4w3nwb0"
+path="res://.godot/imported/If The Sun Burns Out Tonight (feat. Oli Sykes & Courtney LaPlante).mp3-bf569cda782b5bed6a72633d5757f6c9.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/ifTheSunBurnsOutTonight/If The Sun Burns Out Tonight (feat. Oli Sykes & Courtney LaPlante).mp3"
+dest_files=["res://.godot/imported/If The Sun Burns Out Tonight (feat. Oli Sykes & Courtney LaPlante).mp3-bf569cda782b5bed6a72633d5757f6c9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

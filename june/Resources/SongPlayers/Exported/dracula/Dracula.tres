@@ -10,4 +10,5 @@ image_texture = ExtResource("1_5xbbm")
 song_stream = ExtResource("3_y624l")
 song_name = "Dracula"
 artist_name = "Tame Impala"
+beat_drop_time = 9.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

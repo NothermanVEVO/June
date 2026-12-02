@@ -10,4 +10,6 @@ image_texture = ExtResource("1_o67x4")
 song_stream = ExtResource("3_o16k8")
 song_name = "Clique"
 artist_name = "Hayve & Typhon"
+has_drop = true
+beat_drop_time = 58.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

@@ -10,4 +10,6 @@ image_texture = ExtResource("1_fjld4")
 song_stream = ExtResource("3_nvmr5")
 song_name = "Suicide Note I"
 artist_name = "Dysmn"
+has_drop = true
+beat_drop_time = 146.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

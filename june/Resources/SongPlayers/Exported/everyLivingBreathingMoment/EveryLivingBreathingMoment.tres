@@ -10,4 +10,5 @@ image_texture = ExtResource("1_143vq")
 song_stream = ExtResource("3_e4m2w")
 song_name = "Every Living Breathing Moment"
 artist_name = "Grant Steller"
+beat_drop_time = 10.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

@@ -10,4 +10,6 @@ image_texture = ExtResource("1_763q6")
 song_stream = ExtResource("3_ldmyv")
 song_name = "You're On (ft. Kyan)"
 artist_name = "Madeon"
+has_drop = true
+beat_drop_time = 22.1
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

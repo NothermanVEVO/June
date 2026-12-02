@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://qnaruq0wak7n"
+path="res://.godot/imported/RAY VOLPE - SONG REQUEST.mp3-8a3278c8e6f77a34d53a36e9668cc9e1.mp3str"
+
+[deps]
+
+source_file="res://Resources/SongPlayers/Exported/songRequest/RAY VOLPE - SONG REQUEST.mp3"
+dest_files=["res://.godot/imported/RAY VOLPE - SONG REQUEST.mp3-8a3278c8e6f77a34d53a36e9668cc9e1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cur6o73wglkmc"]
 
 [ext_resource type="Shader" uid="uid://c8atk1xtpussi" path="res://shaders/stripes.gdshader" id="1_acmvo"]
-[ext_resource type="FontFile" uid="uid://bk7uiutchpno7" path="res://assets/fonts/Kalufira.otf" id="1_mo4av"]
 [ext_resource type="Script" uid="uid://dd7c88gk5nhmi" path="res://NewScreens/NewStartScreen/StartScreen.gd" id="1_rkkjs"]
 [ext_resource type="Shader" uid="uid://cot3vk4m1rkb0" path="res://shaders/BetterShine.gdshader" id="1_xxjun"]
 [ext_resource type="Shader" uid="uid://bmw5s43v6d2yp" path="res://shaders/ParallaxStars.gdshader" id="2_aqhs8"]
@@ -27,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://p6fuyaicpugw" path="res://Test Samples/after the storm   what comes next.jpg" id="22_420u5"]
 [ext_resource type="Texture2D" uid="uid://xl4fiw5mi7cf" path="res://assets/icons/arrow-right.png" id="23_4c6s7"]
 [ext_resource type="Script" uid="uid://df86wxg5fkqo5" path="res://NewScreens/NewStartScreen/BarsControl.gd" id="24_4c6s7"]
+[ext_resource type="Script" uid="uid://cd82y20v50g8o" path="res://NewScreens/NewStartScreen/ChangeScreens.gd" id="27_he5jm"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_we570"]
 shader = ExtResource("2_aqhs8")
@@ -175,14 +175,14 @@ fill_to = Vector2(0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c51tn"]
 bg_color = Color(1, 1, 1, 1)
-skew = Vector2(-0.47, 0)
+skew = Vector2(-0.275, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_acmvo"]
 bg_color = Color(1, 1, 1, 1)
-skew = Vector2(-0.47, 0)
+skew = Vector2(-0.275, 0)
 
 [sub_resource type="Gradient" id="Gradient_kdyng"]
-colors = PackedColorArray(0.105882354, 0.2901961, 0.5019608, 1, 0.1764706, 0.42745098, 0.6862745, 1)
+colors = PackedColorArray(0.11560001, 0.47305343, 0.68, 1, 0.12039999, 0.5888134, 0.86, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_ya2pj"]
 gradient = SubResource("Gradient_kdyng")
@@ -312,7 +312,7 @@ shader_parameter/progress = -1.0
 shader_parameter/shine_color = Color(1, 1, 1, 1)
 
 [sub_resource type="Gradient" id="Gradient_p43m0"]
-colors = PackedColorArray(0.47843137, 0.14117648, 0.21960784, 1, 0.6509804, 0.22745098, 0.3137255, 1)
+colors = PackedColorArray(0.63, 0.17009999, 0.23141994, 1, 0.9411765, 0.19607843, 0.2901961, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_bvxi3"]
 gradient = SubResource("Gradient_p43m0")
@@ -349,16 +349,12 @@ shader_parameter/angle = 350.0
 shader_parameter/progress = -1.0
 shader_parameter/shine_color = Color(1, 1, 1, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_368sr"]
-bg_color = Color(1, 1, 1, 1)
-skew = Vector2(0.47, 0)
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3tisi"]
 bg_color = Color(1, 1, 1, 1)
-skew = Vector2(0.47, 0)
+skew = Vector2(0.275, 0)
 
 [sub_resource type="Gradient" id="Gradient_bvxi3"]
-colors = PackedColorArray(0.09019608, 0.3764706, 0.2901961, 1, 0.15294118, 0.52156866, 0.4, 1)
+colors = PackedColorArray(0.15959997, 0.57, 0.37848, 1, 0.144, 0.72, 0.4512, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_irgb0"]
 gradient = SubResource("Gradient_bvxi3")
@@ -423,10 +419,10 @@ shader_parameter/transparent_background = true
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jboig"]
 bg_color = Color(1, 1, 1, 1)
-skew = Vector2(0.47, 0)
+skew = Vector2(0.275, 0)
 
 [sub_resource type="Gradient" id="Gradient_drcyc"]
-colors = PackedColorArray(0.23137255, 0.2627451, 0.34509805, 1, 0.34509805, 0.38039216, 0.47058824, 1)
+colors = PackedColorArray(0.414, 0.429, 0.45, 1, 0.45049998, 0.483625, 0.53, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_0ru83"]
 gradient = SubResource("Gradient_drcyc")
@@ -568,6 +564,10 @@ shader_parameter/angle = 315.0
 shader_parameter/progress = 0.0
 shader_parameter/shine_color = Color(1, 1, 1, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_368sr"]
+bg_color = Color(1, 1, 1, 1)
+skew = Vector2(0.47, 0)
+
 [sub_resource type="Shader" id="Shader_he5jm"]
 code = "
 shader_type canvas_item;
@@ -613,7 +613,7 @@ shader_parameter/transparent_background = true
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ag3ns"]
 bg_color = Color(1, 1, 1, 1)
-skew = Vector2(-0.275, 0)
+skew = Vector2(0.275, 0)
 corner_detail = 1
 
 [sub_resource type="Gradient" id="Gradient_40vj3"]
@@ -627,7 +627,7 @@ use_hdr = true
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_420u5"]
 bg_color = Color(0, 0, 0, 1)
-skew = Vector2(-0.275, 0)
+skew = Vector2(0.275, 0)
 corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tmfg2"]
@@ -658,14 +658,6 @@ texture = SubResource("GradientTexture2D_40vj3")
 texture_margin_top = 1.0
 texture_margin_bottom = 1.0
 
-[sub_resource type="Gradient" id="Gradient_v50bl"]
-offsets = PackedFloat32Array(0, 0.560241, 1)
-colors = PackedColorArray(0.33228004, 0.101399995, 0.39, 1, 0.8509804, 0.25882354, 1, 1, 0.94600004, 0.73, 1, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_xxjun"]
-gradient = SubResource("Gradient_v50bl")
-fill_from = Vector2(1, 1)
-
 [sub_resource type="Gradient" id="Gradient_3tisi"]
 interpolation_mode = 2
 colors = PackedColorArray(1, 0.9490196, 0.47843137, 1, 1, 0.72156864, 0, 1)
@@ -677,13 +669,15 @@ fill = 2
 fill_from = Vector2(1, 0)
 fill_to = Vector2(0, 1)
 
-[node name="StartScreen" type="MarginContainer" unique_id=514367470 node_paths=PackedStringArray("background_elements", "border_elements", "middle_elements")]
+[node name="StartScreen" type="MarginContainer" unique_id=514367470 node_paths=PackedStringArray("drop_buttons", "background_elements", "border_elements", "middle_elements")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+offset_transform_enabled = true
 script = ExtResource("1_rkkjs")
+drop_buttons = [NodePath("MiddleButtons/VBoxContainer/HBoxContainer/Solo"), NodePath("MiddleButtons/VBoxContainer/HBoxContainer/Online"), NodePath("MiddleButtons/VBoxContainer/HBoxContainer2/Editor"), NodePath("MiddleButtons/VBoxContainer/HBoxContainer2/Settings"), NodePath("BorderButtons/User"), NodePath("BorderButtons/Exit")]
 background_elements = NodePath("Title2")
 background_material = SubResource("ShaderMaterial_we570")
 border_elements = NodePath("BorderButtons")
@@ -711,14 +705,14 @@ layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
 
-[node name="TextureRect3" type="TextureRect" parent="." unique_id=443776497]
+[node name="BackgroundTexture" type="TextureRect" parent="." unique_id=443776497]
 clip_children = 2
 z_index = -1
 layout_mode = 2
 offset_transform_enabled = true
 texture = SubResource("GradientTexture2D_sf7k8")
 
-[node name="ColorRect" type="ColorRect" parent="TextureRect3" unique_id=1625515993]
+[node name="ColorRect" type="ColorRect" parent="BackgroundTexture" unique_id=1625515993]
 material = SubResource("ShaderMaterial_we570")
 layout_mode = 0
 offset_right = 1920.0
@@ -752,6 +746,7 @@ hue_variation_max = 0.05
 hue_variation_curve = SubResource("Curve_aqhs8")
 
 [node name="PseudoGlow" type="TextureRect" parent="." unique_id=952153144]
+visible = false
 layout_mode = 2
 texture = SubResource("GradientTexture2D_epr0v")
 script = ExtResource("4_he5jm")
@@ -796,11 +791,11 @@ theme_override_constants/margin_right = 110
 [node name="VBoxContainer" type="VBoxContainer" parent="MiddleButtons" unique_id=1884345031]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_constants/separation = 55
+theme_override_constants/separation = 50
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MiddleButtons/VBoxContainer" unique_id=369285184]
 layout_mode = 2
-theme_override_constants/separation = 70
+theme_override_constants/separation = 50
 alignment = 1
 
 [node name="Solo" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer" unique_id=632104757]
@@ -892,7 +887,7 @@ vertical_alignment = 1
 [node name="Description" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer/Solo/PanelContainer" unique_id=1315680232]
 visible = false
 layout_mode = 2
-theme_override_constants/margin_left = 60
+theme_override_constants/margin_left = 41
 theme_override_constants/margin_bottom = 2
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer/Solo/PanelContainer/Description" unique_id=310372702]
@@ -937,14 +932,14 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(-50, 0)
+offset_transform_position = Vector2(-31, 0)
 theme_override_styles/panel = SubResource("StyleBoxFlat_acmvo")
 
 [node name="TitleText" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer/Solo/PanelContainer" unique_id=2056720111]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_constants/margin_left = -5
+theme_override_constants/margin_left = 25
 theme_override_constants/margin_top = 6
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer/Solo/PanelContainer/TitleText" unique_id=932653692]
@@ -966,7 +961,7 @@ modulate = Color(0, 0, 0, 0.2901961)
 texture_filter = 6
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_position = Vector2(333.14, 47.715)
+offset_transform_position = Vector2(328.45, 47.715)
 offset_transform_rotation = 0.27925268
 offset_transform_pivot = Vector2(-128, 0)
 texture = ExtResource("9_sf7k8")
@@ -978,7 +973,7 @@ modulate = Color(18.892157, 18.892157, 18.892157, 1)
 texture_filter = 6
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_position = Vector2(331.075, 41.495)
+offset_transform_position = Vector2(318, 41.495)
 offset_transform_rotation = 0.27925268
 offset_transform_pivot = Vector2(-128, 0)
 texture = ExtResource("9_sf7k8")
@@ -995,7 +990,7 @@ color = Color(18.892157, 18.892157, 18.892157, 1)
 [node name="Button" type="Button" parent="MiddleButtons/VBoxContainer/HBoxContainer/Solo" unique_id=1441938903]
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_scale = Vector2(1.25, 1)
+offset_transform_scale = Vector2(1.12, 1)
 offset_transform_visual_only = false
 mouse_default_cursor_shape = 2
 flat = true
@@ -1089,7 +1084,7 @@ vertical_alignment = 1
 [node name="Description" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer/Online/PanelContainer" unique_id=139890860]
 visible = false
 layout_mode = 2
-theme_override_constants/margin_left = 60
+theme_override_constants/margin_left = 41
 theme_override_constants/margin_bottom = 2
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer/Online/PanelContainer/Description" unique_id=863276689]
@@ -1134,14 +1129,14 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(-50, 0)
+offset_transform_position = Vector2(-31, 0)
 theme_override_styles/panel = SubResource("StyleBoxFlat_acmvo")
 
 [node name="TitleText" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer/Online/PanelContainer" unique_id=1806406966]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_constants/margin_left = -5
+theme_override_constants/margin_left = 25
 theme_override_constants/margin_top = 6
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer/Online/PanelContainer/TitleText" unique_id=1507004392]
@@ -1163,7 +1158,7 @@ modulate = Color(0, 0, 0, 0.2901961)
 texture_filter = 6
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_position = Vector2(347.375, 47.715)
+offset_transform_position = Vector2(324.785, 47.715)
 offset_transform_rotation = 0.27925268
 offset_transform_pivot = Vector2(-128, 0)
 texture = ExtResource("6_ou6w2")
@@ -1175,7 +1170,7 @@ modulate = Color(18.892157, 18.892157, 18.892157, 1)
 texture_filter = 6
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_position = Vector2(341.005, 41.495)
+offset_transform_position = Vector2(318, 41.495)
 offset_transform_rotation = 0.27925268
 offset_transform_pivot = Vector2(-128, 0)
 texture = ExtResource("6_ou6w2")
@@ -1192,7 +1187,7 @@ color = Color(18.892157, 18.892157, 18.892157, 1)
 [node name="Button" type="Button" parent="MiddleButtons/VBoxContainer/HBoxContainer/Online" unique_id=188427677]
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_scale = Vector2(1.25, 1)
+offset_transform_scale = Vector2(1.12, 1)
 offset_transform_visual_only = false
 mouse_default_cursor_shape = 2
 flat = true
@@ -1205,7 +1200,7 @@ theme_override_constants/separation = 93
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="MiddleButtons/VBoxContainer" unique_id=1535056625]
 layout_mode = 2
-theme_override_constants/separation = 70
+theme_override_constants/separation = 50
 alignment = 1
 
 [node name="VSeparator" type="VSeparator" parent="MiddleButtons/VBoxContainer/HBoxContainer2" unique_id=73944427]
@@ -1227,7 +1222,7 @@ z_index = -1
 layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(-20, 15)
-theme_override_styles/panel = SubResource("StyleBoxFlat_368sr")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3tisi")
 
 [node name="PanelContainer" type="PanelContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor" unique_id=296993291]
 self_modulate = Color(0.6392157, 0.6392157, 0.6392157, 1)
@@ -1303,7 +1298,7 @@ vertical_alignment = 1
 [node name="Description" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor/PanelContainer" unique_id=253011604]
 visible = false
 layout_mode = 2
-theme_override_constants/margin_left = -36
+theme_override_constants/margin_left = -12
 theme_override_constants/margin_bottom = 2
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor/PanelContainer/Description" unique_id=24919067]
@@ -1348,14 +1343,14 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(45, 0)
+offset_transform_position = Vector2(27, 0)
 theme_override_styles/panel = SubResource("StyleBoxFlat_jboig")
 
 [node name="TitleText" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor/PanelContainer" unique_id=990390600]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_constants/margin_left = 85
+theme_override_constants/margin_left = 80
 theme_override_constants/margin_top = 6
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor/PanelContainer/TitleText" unique_id=1661719006]
@@ -1406,7 +1401,7 @@ color = Color(18.892157, 18.892157, 18.892157, 1)
 [node name="Button" type="Button" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Editor" unique_id=1218637462]
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_scale = Vector2(1.25, 1)
+offset_transform_scale = Vector2(1.12, 1)
 offset_transform_visual_only = false
 mouse_default_cursor_shape = 2
 flat = true
@@ -1424,7 +1419,7 @@ z_index = -1
 layout_mode = 2
 offset_transform_enabled = true
 offset_transform_position = Vector2(-20, 15)
-theme_override_styles/panel = SubResource("StyleBoxFlat_368sr")
+theme_override_styles/panel = SubResource("StyleBoxFlat_3tisi")
 
 [node name="PanelContainer" type="PanelContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings" unique_id=1221157510]
 self_modulate = Color(0.6392157, 0.6392157, 0.6392157, 1)
@@ -1500,7 +1495,7 @@ vertical_alignment = 1
 [node name="Description" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings/PanelContainer" unique_id=2146384666]
 visible = false
 layout_mode = 2
-theme_override_constants/margin_left = -36
+theme_override_constants/margin_left = -12
 theme_override_constants/margin_bottom = 2
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings/PanelContainer/Description" unique_id=1231772940]
@@ -1545,14 +1540,14 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(45, 0)
+offset_transform_position = Vector2(27, 0)
 theme_override_styles/panel = SubResource("StyleBoxFlat_jboig")
 
 [node name="TitleText" type="MarginContainer" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings/PanelContainer" unique_id=2051919774]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_constants/margin_left = 85
+theme_override_constants/margin_left = 80
 theme_override_constants/margin_top = 6
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings/PanelContainer/TitleText" unique_id=827738117]
@@ -1603,7 +1598,7 @@ color = Color(18.892157, 18.892157, 18.892157, 1)
 [node name="Button" type="Button" parent="MiddleButtons/VBoxContainer/HBoxContainer2/Settings" unique_id=1320033802]
 layout_mode = 2
 offset_transform_enabled = true
-offset_transform_scale = Vector2(1.25, 1)
+offset_transform_scale = Vector2(1.12, 1)
 offset_transform_visual_only = false
 mouse_default_cursor_shape = 2
 flat = true
@@ -2147,7 +2142,8 @@ theme_override_constants/separation = -8
 layout_mode = 2
 size_flags_horizontal = 3
 offset_transform_enabled = true
-theme_override_constants/margin_left = -8
+theme_override_constants/margin_left = 1
+theme_override_constants/margin_right = 4
 
 [node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/SongName" unique_id=307094279]
 custom_maximum_size = Vector2(1130, -1)
@@ -2166,6 +2162,8 @@ vertical_alignment = 1
 
 [node name="Artist" type="MarginContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1535157817]
 layout_mode = 2
+theme_override_constants/margin_left = -2
+theme_override_constants/margin_right = 4
 
 [node name="RichTextLabel" type="RichTextLabel" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer/Artist" unique_id=1794464291]
 self_modulate = Color(0.9, 0.9, 0.9, 0.84313726)
@@ -2217,6 +2215,7 @@ flat = true
 
 [node name="MarginContainer2" type="MarginContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/VBoxContainer" unique_id=845302194]
 layout_mode = 2
+theme_override_constants/margin_left = -8
 theme_override_constants/margin_right = 55
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="BorderButtons/SongDisplay/PanelContainer/MarginContainer/VBoxContainer/MarginContainer2" unique_id=1741911596]
@@ -2272,41 +2271,7 @@ theme_override_styles/background = SubResource("StyleBoxFlat_l65tw")
 theme_override_styles/fill = SubResource("StyleBoxTexture_4c6s7")
 show_percentage = false
 
-[node name="Title" type="MarginContainer" parent="." unique_id=1392246055]
-visible = false
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-theme_override_constants/margin_left = 55
-theme_override_constants/margin_top = 39
-
-[node name="RichTextLabel" type="RichTextLabel" parent="Title" unique_id=1111752856]
-clip_children = 2
-layout_mode = 2
-theme_override_colors/default_color = Color(0.8520001, 0.26, 1, 1)
-theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.49411765)
-theme_override_constants/shadow_outline_size = 17
-theme_override_constants/shadow_offset_y = 8
-theme_override_fonts/normal_font = ExtResource("1_mo4av")
-theme_override_font_sizes/normal_font_size = 268
-bbcode_enabled = true
-text = "[tornado radius=1 freq=1 connected=1]June[/tornado]"
-fit_content = true
-autowrap_mode = 0
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="TextureRect" type="TextureRect" parent="Title/RichTextLabel" unique_id=643904155]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = SubResource("GradientTexture2D_xxjun")
-expand_mode = 1
-
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=684553143]
+[node name="Logo" type="MarginContainer" parent="." unique_id=684553143]
 modulate = Color(1, 1, 1, 0.92941177)
 layout_mode = 2
 size_flags_horizontal = 0
@@ -2314,7 +2279,7 @@ size_flags_vertical = 0
 theme_override_constants/margin_left = 30
 theme_override_constants/margin_top = 10
 
-[node name="TitleStar" type="Sprite2D" parent="MarginContainer" unique_id=1713688432]
+[node name="TitleStar" type="Sprite2D" parent="Logo" unique_id=1713688432]
 self_modulate = Color(1, 0.8235294, 0.24705882, 1)
 clip_children = 2
 texture_filter = 6
@@ -2322,7 +2287,7 @@ position = Vector2(226, 50)
 scale = Vector2(0.3828125, 0.3828125)
 texture = ExtResource("14_368sr")
 
-[node name="TitleStarGradient" type="TextureRect" parent="MarginContainer/TitleStar" unique_id=1403070280]
+[node name="TitleStarGradient" type="TextureRect" parent="Logo/TitleStar" unique_id=1403070280]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -2335,7 +2300,7 @@ grow_vertical = 2
 offset_transform_enabled = true
 texture = SubResource("GradientTexture2D_we570")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer" unique_id=1187665681]
+[node name="RichTextLabel" type="RichTextLabel" parent="Logo" unique_id=1187665681]
 layout_mode = 2
 theme_override_colors/default_color = Color(0.972549, 0.98039216, 0.98039216, 1)
 theme_override_constants/shadow_offset_x = -2
@@ -2347,6 +2312,32 @@ text = "JUNE"
 fit_content = true
 autowrap_mode = 0
 
+[node name="QuestionLabel" type="RichTextLabel" parent="." unique_id=407951806]
+visible = false
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("7_4rnyi")
+theme_override_font_sizes/normal_font_size = 44
+bbcode_enabled = true
+text = "If you could ask
+for anything in the world...
+                
+what would you [color=#ffd23f]wish[/color] for?
+ "
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChangeScreens" type="Control" parent="." unique_id=1297609462]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+mouse_filter = 2
+script = ExtResource("27_he5jm")
+
+[connection signal="pressed" from="MiddleButtons/VBoxContainer/HBoxContainer/Solo/Button" to="ChangeScreens" method="_on_solo_button_pressed"]
+[connection signal="pressed" from="MiddleButtons/VBoxContainer/HBoxContainer/Online/Button" to="ChangeScreens" method="_on_online_button_pressed"]
+[connection signal="pressed" from="MiddleButtons/VBoxContainer/HBoxContainer2/Editor/Button" to="ChangeScreens" method="_on_editor_button_pressed"]
+[connection signal="pressed" from="MiddleButtons/VBoxContainer/HBoxContainer2/Settings/Button" to="ChangeScreens" method="_on_settings_button_pressed"]
 [connection signal="button_down" from="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/IconContainer/Button" to="BorderButtons/User" method="_on_button_button_down"]
 [connection signal="button_up" from="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/IconContainer/Button" to="BorderButtons/User" method="_on_button_button_up"]
 [connection signal="mouse_entered" from="BorderButtons/User/PanelContainer/MarginContainer/HBoxContainer/IconContainer/Button" to="BorderButtons/User" method="_on_button_mouse_entered"]

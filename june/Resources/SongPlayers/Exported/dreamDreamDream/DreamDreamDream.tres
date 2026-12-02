@@ -10,4 +10,5 @@ image_texture = ExtResource("1_q6ptk")
 song_stream = ExtResource("3_7yvvh")
 song_name = "Dream Dream Dream"
 artist_name = "Madeon"
+beat_drop_time = 9.0
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

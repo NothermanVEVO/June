@@ -10,4 +10,6 @@ image_texture = ExtResource("1_tvm8a")
 song_stream = ExtResource("3_ph3kr")
 song_name = "Kingslayer (feat. BABYMETAL)"
 artist_name = "Bring me the Horizon"
+has_drop = true
+beat_drop_time = 5.2
 metadata/_custom_type_script = "uid://cyrwhvoof8q5b"

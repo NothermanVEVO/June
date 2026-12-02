@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SongDisplay" format=3 uid="uid://bh3yk38r3ehin"]
+
+[ext_resource type="Texture2D" uid="uid://b2eehd1m51msw" path="res://Resources/SongPlayers/Exported/songRequest/song request - ray volpe.jpg" id="1_2tpif"]
+[ext_resource type="Script" uid="uid://cyrwhvoof8q5b" path="res://Resources/SongPlayers/SongDisplay.gd" id="1_6uphr"]
+[ext_resource type="AudioStream" uid="uid://qnaruq0wak7n" path="res://Resources/SongPlayers/Exported/songRequest/RAY VOLPE - SONG REQUEST.mp3" id="3_lk6dw"]
+
+[resource]
+script = ExtResource("1_6uphr")
+image_texture = ExtResource("1_2tpif")
+song_stream = ExtResource("3_lk6dw")
+song_name = "Song Request"
+artist_name = "Ray Volpe"
+has_drop = true
+beat_drop_time = 37.0
+metadata/_custom_type_script = "uid://cyrwhvoof8q5b"
